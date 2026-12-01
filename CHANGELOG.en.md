@@ -1,5 +1,33 @@
 # Changelog
 
+## 26-12-01.8
+
+### Added
+
+- **Sensors.** Buttons can be arranged along the bottom or in two side columns. The editor highlights the selected layout and shows the edit icon in light mode.
+- **Sensors.** Tap the fuel tile to switch between litres remaining and space in the tank.
+- **Sensors.** The ESC control is available when the vehicle is stationary and the selected regeneration mode supports it.
+- **Controls.** Climate settings show the saved values. Turning off restoration clears them.
+- **Remote access.** The phone can reconnect over Bluetooth when the vehicle is opened after a remote start.
+- **Lights.** Cabin ambient lighting can be set to come on with the headlights and go out when they are switched off.
+- **Service.** After a short press of the star button, the log records the 360° camera request, the factory system’s response and any reason it gives for a refusal.
+
+### Fixed
+
+- **Display.** The front light option on the vehicle graphic is called “Front light bar” on hybrids and “Front light whiskers” on electric vehicles.
+- **Remote access.** Remote start is recognised after locking the vehicle from outside, even after recent screen use.
+- **Remote access.** The timer can turn off a locked vehicle in Park with climate control or the engine running if the doors stayed closed and the screen was untouched.
+- **Climate.** Driving settings return when entering after remote warm-up. Steering wheel and seat heating follow the selected remote settings.
+- **Climate.** Manual settings are retained when leaving AUTO with climate control running.
+- **Climate.** The driver’s manually selected seat heating level is saved.
+- **Lights.** Headlights switched off manually on a locked vehicle in Park stay off until the next unlock and lock cycle.
+- **Cameras.** Selecting “None” for reverse closes an open camera view on the instrument cluster.
+- **Lower panel.** On EX5 EM-i firmware 260551, the installer keeps the factory panel.
+- **Instrument cluster.** At 10% charge and below, the number and gauge show the actual charge level.
+- **Instrument cluster.** Cabin temperature uses the factory sensor with a warm-up correction.
+- **Head-up display.** In Snow mode, neutral vehicle icons change colour together with speed and lane markings. Colour packs can be reapplied.
+- **Sound.** The log captures audio system status when sound is lost. The amplifier restart message has been clarified.
+
 ## 26-11-22.49
 
 ### Added
