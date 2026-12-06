@@ -1,5 +1,29 @@
 # Changelog
 
+## 26-12-06.45
+
+### Added
+
+- **Instrument cluster.** With a route active, you can switch from tyre pressures to route guidance in the Vehicle section, even when the map is open only on the centre display.
+- **Controls.** Music can now stay muted during a remote start until the vehicle is unlocked. Unlocking restores the configured startup volume or the volume before the remote start.
+- **Sound.** Choose the music volume at system startup. Moving the slider changes the volume immediately.
+- **Sound.** You can turn off last-track memory. After startup, the bottom bar and the home screen player show a track title only when playback starts.
+- **Status bar.** The steering wheel and driver seat heating buttons can each cycle through all levels or switch maximum heat on and off.
+- **Bottom bar.** Added support for the standard Monjaro bottom bar, version 5290.SOP.
+- **Home screen.** The GeelyTune launcher offers 12 panels. You can choose which panels to show, arrange them in any order and customise three widget sets.
+- **Home screen.** Navigator can fill two thirds of the screen while you scroll through other panels alongside the map. The one-third map offers standard and large scales.
+- **Home screen.** In the GeelyTune launcher, the Back button on the bottom bar scrolls the panels back to the start.
+- **History.** History records trips with their routes and statistics, parking stops, charging sessions and refuelling stops. Trip summaries also show the weather and how long the wipers ran when those details are available.
+- **History.** You can keep records in vehicle storage when GeelyTune is uninstalled or back them up to a USB drive for restoration on the same head unit.
+
+### Fixed
+
+- **Navigation.** The instrument cluster keeps the route map visible during brief interruptions in the Yandex Auto video feed.
+- **Controls.** After rapid cabin heating, the next trip restores the previously selected front seat heating levels.
+- **Sound.** After startup, the media bridge switches to the selected player even if the previous trip’s track is still on screen. Playback can be started from the steering wheel.
+- **Update.** Switching profiles no longer triggers a false instrument cluster update notification. If the new settings require a restart, the “Apply instrument cluster settings” button appears.
+- **Update.** After media bridge installation, the results show whether the component was installed and whether its permissions were granted.
+
 ## 26-12-01.8
 
 ### Added
