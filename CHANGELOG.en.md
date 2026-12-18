@@ -1,5 +1,109 @@
 # Changelog
 
+## 26-12-18.50
+
+### Added
+
+- **Battery.** The 12 V battery voltage is shown along with a 30-day history. The charts also show the DC/DC converter’s status and output current.
+- **Controls.** “Expand storage” frees up space for dashcam recordings by deleting the built-in navigation system’s offline maps.
+- **Buttons.** The “Home” action lets you return to the home screen by holding down a steering wheel button.
+- **Display.** The theme can now switch automatically at sunrise and sunset. Each switch can be set up to 60 minutes earlier or later.
+- **Status bar.** Your profile saves only the cruise control type (ACC or ICC) selected in the status bar. This choice is restored when the vehicle starts in Park (P).
+- **Dock.** The “Tailgate” button opens and closes the power tailgate in Park (P).
+- **Home screen.** Status bar settings are now available under “Display”.
+- **Home screen.** The player window in the “Audio and video” panel can take up one third or two thirds of the screen.
+- **Home screen.** The “Battery energy” tile shows how much energy remains in the battery in kWh.
+
+### Fixed
+
+- **Navigation.** When the map is set to appear only during route guidance, the instrument cluster and head-up display connect to Yandex Navigator only while guidance is active.
+- **Controls.** If the vehicle wakes up while locked, climate ECO mode is restored only once you get in.
+- **Sound.** The EX5 EV no longer prompts you to update the pedestrian warning sound again after a restart.
+- **Dock.** The Yandex Maps shortcut stays in its selected position.
+- **Home screen.** Fixed an issue with switching Auto Hold on and off. Requires an updated version of GeelyMediaBridge.
+- **Home screen.** The map and player keep their size when the keyboard appears and stay on top of the feed while scrolling.
+- **History.** The trip list opens faster. The loading indicator stays visible until the entries appear.
+- **History.** Fixed route recording when location data comes from a phone or an external GPS receiver.
+- **History.** The route line now breaks at long gaps or sudden jumps in location data.
+- **History.** If the primary map is unavailable, OpenStreetMap takes over for the next 24 hours.
+- **Update.** Turning off automatic update checks hides the status bar icon and stops new version alerts.
+
+## 26-12-14.17
+
+### Added
+
+- **Status bar.** The Home screen button switches between the factory launcher and GeelyTune. Your choice is saved in the current profile.
+- **Status bar.** The HUD button turns the head-up display on or off.
+- **Status bar.** The ESC button displays the status of electronic stability control and lets you turn it on or off.
+- **Home screen.** Drag any tile from a window to the space below the car or ADAS. The player or tile already there moves to the original spot.
+- **Home screen.** New widgets let you switch lane keeping assist (LKA), emergency lane keeping assist (ELKA) and hill descent control (HDC) on or off.
+- **Home screen.** Tap the air quality indicator to see what the air quality index means.
+- **Home screen.** As on the head-up display, a plus sign indicates how many more litres of fuel the tank can hold.
+- **History.** Records are grouped by day under Today, Yesterday and earlier dates without the year.
+- **History.** Records show driver profile photos. If you switched profiles during a trip, all profiles used on that trip appear together.
+- **History.** Filter records by driver profile in the date range menu. Clear all checkboxes to show every record for the period without profile photos.
+- **History.** The summary for each tab shows the total cost of trips, charging sessions or refuelling for the selected period.
+- **History.** History settings are grouped under Prices and Other. In Prices, choose a currency and set rates for daytime and night-time home charging, fast charging and petrol.
+- **History.** Two scroll wheels replace the keyboard for numeric entry. One sets the whole number and the other sets the hundredths.
+- **History.** Enter the fuel volume from your receipt in the refuelling record to the nearest 0.01 litre.
+- **History.** You can edit the price per kWh or litre for a single charging or refuelling record. Prices in settings and other records stay the same.
+- **History.** The refuelling cost is calculated automatically from the fuel volume and price per litre.
+- **History.** Power graphs for new charging sessions use actual battery measurements.
+- **History.** Street names get larger as you zoom in on the map.
+- **History.** You can open records in any gear. They stay open when you change gears.
+
+### Fixed
+
+- **Sensors.** Coolant temperature now updates while driving on electric power. A dash replaces the previous reading when current data is unavailable.
+- **Controls.** Fan speed and airflow direction are restored when you enter the vehicle, even in freezing weather. The system respects any changes you make manually.
+- **Controls.** When you enter the vehicle and switch the climate control back on manually, restoring settings no longer turns it off again.
+- **Controls.** You can switch ESC on or off while driving.
+- **Status bar.** Icons return to their configured order when the status bar restarts.
+- **Home screen.** In a player window, audio sources appear in rows of four. Scroll up or down to browse them without moving the panels.
+- **Home screen.** The green stripe no longer appears on the body or windows while charging. The charging station and illuminated cable remain visible.
+- **Home screen.** In the ADAS panel, high beams now illuminate the road ahead of the car.
+- **Home screen.** A closed manual tailgate no longer appears open on the car model.
+- **Home screen.** Switching profiles restores the selected driver’s panel positions and visibility settings.
+- **Home screen.** When a window takes up two thirds of the screen, an unpinned ADAS panel scrolls with the other panels.
+- **Home screen.** Taps and swipes respond immediately after a panel drag is interrupted.
+- **Home screen.** Swipe next to the car to scroll through the panels. While parked, swipe on the car to rotate the 3D model.
+- **Home screen.** Address search in the Yandex Auto panel stays open when the keyboard appears.
+- **History.** Tap or swipe outside the filter to close it and interact with the underlying area in the same gesture. Selecting profiles keeps the filter open.
+- **History.** The list waits until you finish a gesture before refreshing, so taps on records are no longer missed.
+- **History.** The Refuelling tab is hidden on electric vehicles.
+- **Media.** FM radio resumes playback when the head unit starts up. The Play button in the mini player starts the radio without opening its window. Both fixes require an update to GeelyMediaBridge.
+- **Compatibility.** On the Geely E5 with firmware 2.3.0 (261312), the app once again calculates the energy added during charging and estimates the driving range.
+- **Compatibility.** The GeelyTune web installer now works on the 2026 Starship with the DHU650G head unit running build 264442.
+
+## 26-12-11.33
+
+### Added
+
+- **Profiles.** Each driver can choose a home screen, home screen settings and a navigation app. When the embedded map is unavailable, the selected app can open full screen.
+- **Climate.** The climate card supports 3×3, 3×4 and 4×4 grids. Button positions are saved when changing grids. Tap the fan speed reading to open the factory climate controls.
+- **Widgets.** Added ESC and Auto Hold buttons, driver profile widgets and seat position widgets. The 3×3 grid shows sensor readings next to their icons. Tap the coolant temperature to turn polling on or off.
+- **Vehicle and ADAS.** A charging station appears beside the vehicle while it is parked and charging by cable. The ADAS lane shows the selected cruise following distance when the vehicle reports it.
+- **Player.** The player can swap places with the panel below the vehicle or ADAS view. Each profile remembers the choice of cover art or playlist.
+- **Status bar.** Tap the ESC pill to toggle stability control. Blue ESC means on, orange ESC OFF means off. When the state is unknown, the pill shows ESC on a neutral background.
+- **Driver assistance.** The driver monitoring setting is saved in the driver profile.
+- **Comfort parking.** A P with a fan icon now identifies comfort parking on the home screen and in the shade.
+- **History.** Added Kazakhstani tenge (₸) for prices and trip costs.
+
+### Fixed
+
+- **Climate.** The factory reset on entry no longer overwrites saved fan speed or airflow direction. In freezing weather, GeelyTune restores the saved direction even if the car switched to the windshield before the head unit started. The driver's manual selection takes priority.
+- **ADAS panel.** When navigation occupies two thirds of the screen, an unpinned left panel scrolls with the other cards all the way to the last one. A pinned panel stays in place.
+- **Profiles.** Navigation stays on screen when switching profiles. Service mode opens the factory home screen and restores the driver's home screen on exit.
+- **Navigation.** Route guidance works when maps on the instrument cluster and head-up display are off. Buttons in Yandex Auto resize correctly when the window changes size.
+- **Home screen.** The compact climate grid has wider spacing, larger touch targets and larger AUTO and ECO labels. The Auto Hold button checks the vehicle's response. Regeneration and trip statistics buttons are available again on return to the home screen.
+- **Vehicle and ADAS.** Corrected lane markings and nearby vehicle display. When ADAS display is off, using the turn signal preserves the selected view.
+- **Player.** Increased text size in the play queue. Fixed likes in Yandex Music Lite and pausing while a track loads.
+- **Media bridge 26-12-08.1.** When the first player is paused, the bottom bar switches to the second player as it starts playing.
+- **Icons.** Status bar icons retain their contrast in dark mode. The rear fog lamp indicator also works while driving. Updated the trunk and ventilation icons.
+- **Ventilation.** The button is available again after a command. Moving the shade manually cancels delayed closing.
+- **EX5.** Fixed an issue applying the pedestrian warning sound. On EX5 with plugin 6235.OTA4, the GeelyTune bottom bar can update even when the local factory copy is missing.
+- **History.** New trips use the speed reported by the vehicle. Distance is calculated from the odometer, including for older trips with saved readings. Fixed false refuelling events after sleep and recognition of refuelling from an empty tank.
+
 ## 26-12-06.45
 
 ### Added
