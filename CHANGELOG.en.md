@@ -1,5 +1,36 @@
 # Changelog
 
+## 26-12-20.126
+
+### Added
+
+- **Launcher.** The New Year theme is available until January 15.
+- **Display.** New Year theme settings are available in the 2027 section.
+- **Launcher.** Easter eggs are here. Find them all!
+- **Battery.** Traction battery charts show temperature, remaining energy and regenerative braking over the last 30 days. Hybrids also show energy supplied by the engine.
+- **Navigation.** Route information can open automatically on the instrument cluster when a route starts. This option is off by default.
+- **Launcher.** The default map panel size can be set to 1/3 or 2/3 of the screen.
+- **Update.** Large updates are downloaded from the GeelyTune server using parallel connections.
+- **Update.** Tips appear when a connection, download or installation fails.
+- **Maintenance.** Extended diagnostics can be enabled for one section at a time for 24 hours.
+
+### Fixed
+
+- **Cameras.** Fixed a possible crash when starting the side cameras.
+- **Panels.** Fixed display issues with the signal icons and tailgate button.
+- **Launcher.** Pressing Back again on the first panel no longer reloads windows.
+- **Launcher.** Climate controls retain their selected state when vehicle data arrives late.
+- **History.** The current trip’s route updates faster.
+
+### Privacy
+
+GeelyTune encrypts trip history and routes when saving them on the device. As before, this data is not included in the diagnostic log.
+
+- **Weather.** Forecasts, air quality and city lookup now use rounded coordinates.
+- **Maintenance.** VIN checks for service campaigns have been removed.
+- **About.** Installation statistics are no longer collected.
+- **Instrument cluster.** Report submission has been removed. Fault codes are still available in notifications.
+
 ## 26-12-18.50
 
 ### Added
